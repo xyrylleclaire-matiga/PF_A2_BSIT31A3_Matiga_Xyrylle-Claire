@@ -1,0 +1,15 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS folders
+.vs/
+
+# Database files
+*.db
