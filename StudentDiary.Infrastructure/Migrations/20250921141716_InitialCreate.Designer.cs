@@ -7,7 +7,6 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using StudentDiary.Infrastructure.Data;
 
 #nullable disable
-
 namespace StudentDiary.Infrastructure.Migrations
 {
     [DbContext(typeof(StudentDiaryContext))]
